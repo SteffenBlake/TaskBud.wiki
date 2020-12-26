@@ -37,7 +37,7 @@ The index page for Tasks is located at the root of your website, or `/Index`, bo
 * Changes to tasks automatically propagate to other users. When you claim a task, others see the result instantly without needing to refresh their browsers!
 * Click on a task to expand it and see its expanded description and edit button.
 
-## Create a New Task
+## Create or Edit a Task
 
 <img src="https://github.com/SteffenBlake/TaskBud/blob/master/Resources/CreateTask.jpg">
 
@@ -49,3 +49,7 @@ The index page for Tasks is located at the root of your website, or `/Index`, bo
 ** IE: If you set a Task to repeat on the First of each month and its Starter Assignee to 'Sally', and it gets completed on March 20th, it will then get its Wait Until date reset to April 1st (Which is the next valid match for 'First of each month'), and Sally will get it assigned to her regardless of who completed the task prior.
 * If Assignee is set to None, all users will be able to see the Task, and anyone can claim it
 
+# History Manager
+<img src="https://github.com/SteffenBlake/TaskBud/blob/master/Resources/HistoryPage.jpg">
+
+Nearly all actions that you perform on TaskBud will get logged into the History Manager. Simply Swipe left on any of these to 'Undo' them. Once Undone, you can swipe left again to Redo them.
