@@ -14,4 +14,4 @@ Creating Task Groups is restricted to Administrators only. To create a new Task 
 
 The index page for Tasks is located at the root of your website, or `/Index`, both work. This page shows a list of all tasks 
 
-<img src="Resources/IndexPage.jpg"> <img src="Resources/HistoryPage.jpg">
+<img src="../Resources/IndexPage.jpg">
