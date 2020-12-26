@@ -1,4 +1,3 @@
-# Setup Guide
 ## All Platforms
 Step 1: Download your matching release zip from the latest release link here: https://github.com/SteffenBlake/TaskBud/releases/latest
 Windows: You probably want win x64
