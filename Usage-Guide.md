@@ -32,8 +32,8 @@ The index page for Tasks is located at the root of your website, or `/Index`, bo
 ## Functionalities
 * Swipe Tasks Left to mark as complete.
 * Swipe a Task to the right to:
-* > If Assigned to you, unassign it so others can see it
-* > If unassigned, to claim it and assign it to yourself
+  * If Assigned to you, unassign it so others can see it
+  * If unassigned, to claim it and assign it to yourself
 * Changes to tasks automatically propagate to other users. When you claim a task, others see the result instantly without needing to refresh their browsers!
 * Click on a task to expand it and see its expanded description and edit button.
 
@@ -44,9 +44,9 @@ The index page for Tasks is located at the root of your website, or `/Index`, bo
 * Description supports markdown. Markdown guide here: https://www.markdownguide.org/cheat-sheet/
 * Wait Until: Task will not show up until this date
 * Repeat: Setup a Cron Repeat Task via a popup editor
-** Starter Assignee: Who the Assignee will be set to when the task repeats. 'None' is a valid option here.
-** When a Repeating task is completed, rather than being actually completed, it instead gets its Wait Until date updated to be the next valid date and time matching the Cron repeat you set.
-** IE: If you set a Task to repeat on the First of each month and its Starter Assignee to 'Sally', and it gets completed on March 20th, it will then get its Wait Until date reset to April 1st (Which is the next valid match for 'First of each month'), and Sally will get it assigned to her regardless of who completed the task prior.
+  * Starter Assignee: Who the Assignee will be set to when the task repeats. 'None' is a valid option here.
+  * When a Repeating task is completed, rather than being actually completed, it instead gets its Wait Until date updated to be the next valid date and time matching the Cron repeat you set.
+  * IE: If you set a Task to repeat on the First of each month and its Starter Assignee to 'Sally', and it gets completed on March 20th, it will then get its Wait Until date reset to April 1st (Which is the next valid match for 'First of each month'), and Sally will get it assigned to her regardless of who completed the task prior.
 * If Assignee is set to None, all users will be able to see the Task, and anyone can claim it
 
 # History Manager
