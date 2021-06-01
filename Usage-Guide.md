@@ -32,8 +32,8 @@ The index page for Tasks is located at the root of your website, or `/Index`, bo
 ## Functionalities
 * Swipe Tasks Left to mark as complete.
 * Swipe a Task to the right to:
-** If Assigned to you, unassign it so others can see it
-** If unassigned, to claim it and assign it to yourself
+*>  If Assigned to you, unassign it so others can see it
+*>  If unassigned, to claim it and assign it to yourself
 * Changes to tasks automatically propagate to other users. When you claim a task, others see the result instantly without needing to refresh their browsers!
 * Click on a task to expand it and see its expanded description and edit button.
 
